@@ -22,5 +22,3 @@ then
     bindkey '^X' edit-command-line
 fi
 
-
-export PATH="$PATH:$HOME/.local/bin"

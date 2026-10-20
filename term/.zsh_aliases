@@ -9,9 +9,11 @@ alias gitc="git commit"
 alias gitp="git push"
 alias lg="lazygit"
 alias ff="fzf"
-alias bru="brew update && brew upgrade -y && brew upgrade -y --cask --greedy"
+alias bru="brew update && brew upgrade -y --greedy"
 
 export TRASH_CAN="$HOME/.trash"
+export PATH=$PATH:"$HOME/.local/bin"
+
 
 trash() {
     mkdir -p $TRASH_CAN
