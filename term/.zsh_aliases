@@ -27,7 +27,9 @@ serve() {
 }
 
 tospotify() {
-    yt-dlp -x --audio-format m4a --audio-quality 0 --embed-thumbnail --add-metadata -P "~/OneDrive/Music" "$1"
+    local target="${1:-$(pbpaste)}"
+
+    yt-dlp -x -f "ba[ext=m4a]/ba/b" --convert-thumbnail jpg --embed-thumbnail $([[ $1 == *youtu* ]] && echo --embed-metadata) -P "~/OneDrive/Music" "$1" ${args[@]}
 }
 
 cut_video() {
